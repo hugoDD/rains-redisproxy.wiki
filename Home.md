@@ -1,2 +1,2 @@
-* [快速入门](https://github.com/hugoDD/rains-redisproxy/Quickstart)
+* [快速入门](https://github.com/hugoDD/rains-redisproxy/wiki/QuickStart)
 * [打包与安装]
