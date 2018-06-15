@@ -1,4 +1,5 @@
 * [快速入门](https://github.com/hugoDD/rains-redisproxy/wiki/QuickStart)
+* [支持redis指令](https://github.com/hugoDD/rains-redisproxy/wiki/%E6%94%AF%E6%8C%81redis%E5%8E%9F%E7%94%9F%E6%8C%87%E4%BB%A4%E7%9A%84%E6%83%85%E5%86%B5)
 * [打包与安装](https://github.com/hugoDD/rains-redisproxy/wiki/demo)
 * [Redis协议(翻译)](http://ju.outofmemory.cn/entry/108244)
 * [redis master和slave是怎么实现数据同步的](https://blog.csdn.net/hxpjava1/article/details/78347890/)
